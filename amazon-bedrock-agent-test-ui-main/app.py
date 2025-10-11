@@ -9,9 +9,9 @@ import uuid
 import yaml
 
 # Get config from environment variables
-agent_id = 'KZDSC156D2'        #4 Add Agent ID  
-agent_alias_id = 'KWHLSOXXFY'  #5 Add Agent Alias ID
-ui_title =  "Welcome to Hotel Booking Agent"
+agent_id = 'YMBUWHNELG'        #4 Add Agent ID  
+agent_alias_id = '38HAMHTBUA'  #5 Add Agent Alias ID
+ui_title =  "Welcome to Enterprise Travel Agent"
 ui_icon = "BEDROCK_AGENT_TEST_UI_ICON"
 
 
